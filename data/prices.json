@@ -41710,5 +41710,69 @@
     "return_date": "2027-01-16",
     "price": 2237.0,
     "currency": "EUR"
+  },
+  {
+    "timestamp": "2026-12-11T22:42:28.021469",
+    "airline": "Air Caraïbes",
+    "outbound": "2026-12-28",
+    "return_date": "2027-01-15",
+    "price": 2026.0,
+    "currency": "EUR"
+  },
+  {
+    "timestamp": "2026-12-11T22:42:28.109543",
+    "airline": "Corsair",
+    "outbound": "2026-12-28",
+    "return_date": "2027-01-15",
+    "price": 2369.0,
+    "currency": "EUR"
+  },
+  {
+    "timestamp": "2026-12-11T22:42:57.869537",
+    "airline": "Air Caraïbes",
+    "outbound": "2026-12-28",
+    "return_date": "2027-01-16",
+    "price": 2079.0,
+    "currency": "EUR"
+  },
+  {
+    "timestamp": "2026-12-11T22:42:57.936228",
+    "airline": "Corsair",
+    "outbound": "2026-12-28",
+    "return_date": "2027-01-16",
+    "price": 2398.0,
+    "currency": "EUR"
+  },
+  {
+    "timestamp": "2026-12-11T22:43:27.921677",
+    "airline": "Air Caraïbes",
+    "outbound": "2026-12-29",
+    "return_date": "2027-01-15",
+    "price": 2026.0,
+    "currency": "EUR"
+  },
+  {
+    "timestamp": "2026-12-11T22:43:27.987244",
+    "airline": "Corsair",
+    "outbound": "2026-12-29",
+    "return_date": "2027-01-15",
+    "price": 2208.0,
+    "currency": "EUR"
+  },
+  {
+    "timestamp": "2026-12-11T22:43:58.022000",
+    "airline": "Air Caraïbes",
+    "outbound": "2026-12-29",
+    "return_date": "2027-01-16",
+    "price": 2079.0,
+    "currency": "EUR"
+  },
+  {
+    "timestamp": "2026-12-11T22:43:58.087465",
+    "airline": "Corsair",
+    "outbound": "2026-12-29",
+    "return_date": "2027-01-16",
+    "price": 2237.0,
+    "currency": "EUR"
   }
 ]
